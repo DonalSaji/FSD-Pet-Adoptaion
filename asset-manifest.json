@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/FSD-Pet-Adoptaion/static/css/main.51e64c72.css",
+    "main.js": "/FSD-Pet-Adoptaion/static/js/main.0a130060.js",
+    "static/js/453.094ad429.chunk.js": "/FSD-Pet-Adoptaion/static/js/453.094ad429.chunk.js",
+    "index.html": "/FSD-Pet-Adoptaion/index.html",
+    "main.51e64c72.css.map": "/FSD-Pet-Adoptaion/static/css/main.51e64c72.css.map",
+    "main.0a130060.js.map": "/FSD-Pet-Adoptaion/static/js/main.0a130060.js.map",
+    "453.094ad429.chunk.js.map": "/FSD-Pet-Adoptaion/static/js/453.094ad429.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.51e64c72.css",
+    "static/js/main.0a130060.js"
+  ]
+}
